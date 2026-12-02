@@ -46,3 +46,7 @@
 ## SIAP SUBMIT — menunggu agen utama
 - Yang sudah siap: kode + uji lokal PASS + repo PUBLIC + About terverifikasi + HEAD MATCH.
 - Yang masih perlu agen utama: selesaikan bundle (blocker prompt di atas) → kit check → submit. Batas submit harian: max_per_day 5.
+
+## SUBMITTED 2026-12-02 ~22:05 WIB (batch 21:22)
+- Main agent: bundle v1 dari nol --muse-usage 10 rows (resep --no-discover --session builder 1b304bba --prompt-file prompt-bounty-watch.txt --prompt-origin scheduled --parent-session 87f320fc --system-prompt), bundle v1 sha256 c25fc74ab45baf21; kit check fresh 14 passed, 0 failed (reproduces 67.0%, run_record PASS — blocker prompt sesi cron 6eba2b75 TERATASI, priced 10 rows).
+- Submit DITERIMA: submission 01a23747-ebd1-761d-a57b-453ff4f8ad70, claim AF-BWTH1-038YT-D48MQ-A41H6, commit 4398e0bcf91c9b3cdf52a20dc760e04a0591efe3, stage checked. $2, tutup 3 Des 21:00 WIB.
